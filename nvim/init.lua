@@ -1,0 +1,7 @@
+-- vim ui2
+-- require('vim._core.ui2').enable({ })
+
+require('config.options')
+require('config.autocmds')
+require('config.keymap')
+require('config.lazy')
